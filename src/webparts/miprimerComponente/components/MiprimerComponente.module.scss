@@ -1,0 +1,57 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+.miprimerComponente {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f9f9f9;
+  padding: 20px;
+  border-radius: 8px;
+
+  .tituloPrincipal {
+    color: #2e7d32; // Un verde bosque profesional
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #2e7d32;
+    padding-bottom: 10px;
+  }
+
+  .buscadorContenedor {
+    margin-bottom: 25px;
+    
+    // Estilo para el input del buscador
+    input {
+      border: 2px solid #a5d6a7; 
+      border-radius: 20px;
+      padding: 10px 15px;
+      &:focus {
+        border-color: #2e7d32;
+        outline: none;
+      }
+    }
+  }
+
+  .listaEmpleados {
+    list-style: none;
+    padding: 0;
+
+    .itemEmpleado {
+      background: white;
+      margin-bottom: 10px;
+      padding: 15px;
+      border-left: 5px solid #4caf50; // Línea verde al costado
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      border-radius: 4px;
+      transition: transform 0.2s;
+
+      &:hover {
+        transform: scale(1.01);
+        background-color: #f1f8e9;
+      }
+    }
+  }
+}
+
+.container {
+  padding: 20px;
+  background-color: transparent;
+}

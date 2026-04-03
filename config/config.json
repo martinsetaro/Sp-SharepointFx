@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "miprimer-componente-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/miprimerComponente/MiprimerComponenteWebPart.js",
+          "manifest": "./src/webparts/miprimerComponente/MiprimerComponenteWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "MiprimerComponenteWebPartStrings": "lib/webparts/miprimerComponente/loc/{locale}.js"
+  }
+}

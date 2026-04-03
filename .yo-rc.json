@@ -1,0 +1,19 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "useGulp": false,
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "18.19.0",
+    "sdksVersions": {},
+    "version": "1.22.2",
+    "libraryName": "sp-prueba",
+    "libraryId": "b4ee6bc1-6ae5-40fd-9353-b56eed2c5480",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "SPPrueba",
+    "solutionShortDescription": "SPPrueba description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

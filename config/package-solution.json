@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "sp-prueba-client-side-solution",
+    "id": "b4ee6bc1-6ae5-40fd-9353-b56eed2c5480",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.22.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "SPPrueba description"
+      },
+      "longDescription": {
+        "default": "SPPrueba description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "sp-prueba Feature",
+        "description": "The feature that activates elements of the sp-prueba solution.",
+        "id": "7eaf3003-aa42-465b-a363-46e20454ad24",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/sp-prueba.sppkg"
+  }
+}
